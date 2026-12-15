@@ -9,6 +9,9 @@ Dzaki Andryara Alvaro
 101022300060
 ---
 
+Tugas Video desain NIOS V + CustomIP pada board Cyclone V
+https://youtube.com/watch?v=T6hlSkdoygY&feature=shared
+
 ## 1. Project Overview
 Accurate grading of Oil Palm Fresh Fruit Bunches (FFB) is a critical step in palm oil mills to maximize Crude Palm Oil (CPO) extraction rates and maintain low Free Fatty Acid (FFA) levels. Traditional manual grading by human inspectors is subjective, slow, and prone to fatigue, while conventional GPU- or cloud-based computer vision systems suffer from high power consumption, network dependency, and communication latency when deployed directly on edge sorting conveyors.
 
